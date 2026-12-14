@@ -139,8 +139,14 @@
         "href3": "https://github.com/bltcore-com/waypoint/blob/main/7-RELEASE.md#ENV"
       },
       {
-        "pre1": "ㅤ",
-        "name1": "ㅤ"
+        "pre1": "ㅤ"
+      },
+      {
+        "name1": "wp-cli",
+        "href1": "https://github.com/bltcore-com/waypoint-cli"
+      },
+      {
+        "pre1": "ㅤ"
       },
       {
         "label": "-"
@@ -194,6 +200,9 @@
         "title4": "NOT DEPLOTED YET"
       },
       {
+        "pre1": "ㅤ"
+      },
+      {
         "name1": "laf2s1",
         "href1": "https://laf2.bltpos.com:8443/smoke",
         "title1": "La Fortuna laf2 smoke - requires tailscale",
@@ -209,6 +218,9 @@
         "name4": "am",
         "href4": "https://laf2-am.bltpos.com",
         "title4": "La Fortuna AM - store1 - am - requires tailscale"
+      },
+      {
+        "pre1": "ㅤ"
       },
       {
         "name1": "gadios",
@@ -232,6 +244,9 @@
       },
       {
         "label": "-"
+      },
+      {
+        "pre1": "ㅤ"
       },
       {
         "name1": "bltwai",
@@ -286,8 +301,32 @@
         "href3": "https://bltdev.tail681791.ts.net:5173",
         "name4": "kds",
         "href4": "https://bltdev.tail681791.ts.net:5174"
+        },
+        {
+          "pre1": "ㅤ"
+        },
+        {
+          "pre1": "ㅤ"
+        },
+        {
+          "pre1": "ㅤ"
+        },
+        {
+          "label": "-"
+        },
+        {
+          "pre1": "ㅤ"
+        },
+        {
+          "pre1": "ㅤ",
+          "name1": "admin",
+          "name3": "owner"
+        },
+        {
+          "pre1": "ㅤ",
+          "name1": "2506",
+          "name3": "1212"
         }
-
     ]
   },
   "p6": {
@@ -330,6 +369,31 @@
         "href3": "https://bltdev.tail681791.ts.net:5173",
         "name4": "kds",
         "href4": "https://bltdev.tail681791.ts.net:5174"
+        },
+        {
+          "pre1": "ㅤ"
+        },
+        {
+          "pre1": "ㅤ"
+        },
+        {
+          "pre1": "ㅤ"
+        },
+        {
+          "label": "-"
+        },
+        {
+          "pre1": "ㅤ"
+        },
+        {
+          "pre1": "ㅤ",
+          "name1": "manager",
+          "name3": "server"
+        },
+        {
+          "pre1": "ㅤ",
+          "name1": "9999",
+          "name3": "8888"
         }
       ]
   },
@@ -357,31 +421,44 @@
         "pre1": "ㅤ"
       },
       {
-        "pre1": "ㅤ"
+        "pre1": "ㅤㅤㅤ",
+        "name1": "-tail",
+        "href1": "https://console.tailscale.com/admin/machines"
       },
       {
         "pre1": "ㅤ"
       },
       {
-        "name1": "andy",
-        "name2": "2506",
-        "name3": "cat",
-        "name4": "0000"
-      },{
-        "name1": "nick",
-        "name2": "1212",
-        "name3": "chef",
-        "name4": "5555"
-      },{
-        "name1": "mike",
-        "name2": "9999",
-        "name3": "sammy",
-        "name4": "8888"
-        },{
-          "name1": "sally",
-          "name2": "7777",
-          "name3": "billy",
-          "name4": "6666"
+        "name1": "office",
+        "href1": "https://bltdev.tail681791.ts.net:5173/back-office",
+        "name2": "api",
+        "href2": "https://bltdev.tail681791.ts.net:5170/api/v1/version",
+        "name3": "pos",
+        "href3": "https://bltdev.tail681791.ts.net:5173",
+        "name4": "kds",
+        "href4": "https://bltdev.tail681791.ts.net:5174"
+      },
+      {
+        "pre1": "ㅤ"
+      },
+      {
+        "pre1": "ㅤ"
+      },
+      {
+        "label": "-"
+      },
+      {
+        "pre1": "ㅤ"
+      },
+      {
+        "pre1": "ㅤ",
+        "name1": "server",
+        "name3": "bartender"
+      },
+      {
+        "pre1": "ㅤ",
+        "name1": "7777",
+        "name3": "6666"
       }
     ]
   },
@@ -410,6 +487,17 @@
         "pre1": "ㅤ"
       },
       {
+        "pre1": "ㅤ"
+      },
+      {
+        "pre1": "ㅤㅤㅤ",
+        "name1": "-tail",
+        "href1": "https://console.tailscale.com/admin/machines"
+      },
+      {
+        "pre1": "ㅤ"
+      },
+      {
         "name1": "store",
         "href1": "https://gaudios-store.bltcore.com/back-office",
         "title1": "store office, box gaudios001-base, Gaudio's network only",
@@ -422,6 +510,31 @@
         "name4": "kds",
         "href4": "https://gaudios-store-kds.bltcore.com",
         "title4": "store KDS, Gaudio's network only"
+      },
+      {
+        "pre1": "ㅤ"
+      },
+      {
+        "pre1": "ㅤ"
+      },
+      {
+        "pre1": "ㅤ"
+      },
+      {
+        "label": "-"
+      },
+      {
+        "pre1": "ㅤ"
+      },
+      {
+        "pre1": "ㅤ",
+        "name1": "server",
+        "name3": "kitchen"
+      },
+      {
+        "pre1": "ㅤ",
+        "name1": "5555",
+        "name3": "4444"
       }
     ]
   }
